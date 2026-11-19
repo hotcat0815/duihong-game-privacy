@@ -1,0 +1,8 @@
+{
+  "versions": {
+    "0.1.0": {
+      "zh": true,
+      "non_zh": true
+    }
+  }
+}
